@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.audio_cache/
+audio_cache/
+*.wav
+*.mp3
+*.pcm
+.gradio/
+flagged/
