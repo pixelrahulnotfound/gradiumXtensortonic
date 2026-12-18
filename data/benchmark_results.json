@@ -1,0 +1,143 @@
+{
+  "single_utterance_benchmarks": [
+    {
+      "category": "Starter notebook hard sentence (raw)",
+      "input_text": "Dr. Rao's appt is on 03/04 at 5:30 pm, fee $1,250.",
+      "normalized_text": "Dr. Rao's appt is on 03/04 at 5:30 pm, fee $1,250.",
+      "expected_spoken": "Doctor Rao's appointment is on March fourth at five thirty P M, fee one thousand two hundred and fifty dollars.",
+      "observed_stt": "Dr. Rouse Apt is on 03 slash 04 at 5.30 p.m., fee $1,250.",
+      "latency_ms": 4114.1,
+      "ttfa_ms": 1059.7,
+      "audio_duration_s": 7.68,
+      "request_id": "2j6Eif46LIk",
+      "cached": true,
+      "status": "ok"
+    },
+    {
+      "category": "Starter notebook hard sentence (normalized)",
+      "input_text": "Doctor Rao's appointment is on March fourth at five thirty P M, fee one thousand two hundred and fifty dollars.",
+      "normalized_text": "Doctor Rao's appointment is on March fourth at five thirty P M, fee one thousand two hundred and fifty dollars.",
+      "expected_spoken": "Doctor Rao's appointment is on March fourth at five thirty P M, fee one thousand two hundred and fifty dollars.",
+      "observed_stt": "Dr. Rao's appointment is on March 4th at 5.30 p.m., fee $1,250.",
+      "latency_ms": 4161.3,
+      "ttfa_ms": 1116.1,
+      "audio_duration_s": 7.28,
+      "request_id": "g0THqVWmO7U",
+      "cached": true,
+      "status": "ok"
+    },
+    {
+      "category": "Subject-specific vocabulary",
+      "input_text": "Phenolphthalein indicator shifts from colorless to faint pink near the stoichiometric equivalence point of hydrochloric acid and sodium hydroxide.",
+      "normalized_text": "Phenolphthalein indicator shifts from colorless to faint pink near the stoichiometric equivalence point of hydrochloric acid and sodium hydroxide.",
+      "expected_spoken": "Phenolphthalein indicator shifts from colorless to faint pink near the stoichiometric equivalence point of hydrochloric acid and sodium hydroxide.",
+      "observed_stt": "fenol thaline indicator shifts from colorless to faint pink near the stoichiometric equivalence point of hydrochloric acid and sodium hydroxide.",
+      "latency_ms": 4537.5,
+      "ttfa_ms": 1112.0,
+      "audio_duration_s": 9.12,
+      "request_id": "wu-kLRQO4LU",
+      "cached": true,
+      "status": "ok"
+    },
+    {
+      "category": "Indian and international names",
+      "input_text": "Professor Subramanian, Aarav Kulkarni, Doctor Francois Moreau, and Aoife O'Connor co-authored the mechanics paper.",
+      "normalized_text": "Professor Subramanian, Aarav Kulkarni, Doctor Francois Moreau, and Aoife O'Connor co-authored the mechanics paper.",
+      "expected_spoken": "Professor Subramanian, Aarav Kulkarni, Doctor Francois Moreau, and Aoife O'Connor co-authored the mechanics paper.",
+      "observed_stt": "Professor Subermanian Arav Kulkarni, Dr. Francois Moreau, and Aweefe O'Connor co-authored the mechanics paper.",
+      "latency_ms": 4104.1,
+      "ttfa_ms": 1046.6,
+      "audio_duration_s": 7.92,
+      "request_id": "65EPKG6uL7k",
+      "cached": true,
+      "status": "ok"
+    },
+    {
+      "category": "Dates and times",
+      "input_text": "The Bretton Woods session convened on July 22, 1944 at 14:15 UTC, with a follow-up review on 03/04/2026 at 5:30 pm.",
+      "normalized_text": "The Bretton Woods session convened on July 22, 1944 at 14:15 UTC, with a follow-up review on 03/04/2026 at 5:30 pm.",
+      "expected_spoken": "The Bretton Woods session convened on July twenty-second, nineteen forty-four at fourteen fifteen U T C...",
+      "observed_stt": "The Bretton Woods session convened on July 22nd, 1944, at 1415 UTC, with a follow-up review on March 4th, 2026, at 5.30 p.m.",
+      "latency_ms": 6675.5,
+      "ttfa_ms": 2219.7,
+      "audio_duration_s": 11.76,
+      "request_id": "0NxX1JMNcEE",
+      "cached": true,
+      "status": "ok"
+    },
+    {
+      "category": "Decimals and percentages",
+      "input_text": "With 95.4% sensitivity and 22.5 milliliters of 0.10 molar titrant, the computed concentration is 0.09 molar.",
+      "normalized_text": "With 95.4 percent sensitivity and 22.5 milliliters of 0.10 molar titrant, the computed concentration is 0.09 molar.",
+      "expected_spoken": "With ninety-five point four percent sensitivity and twenty-two point five milliliters of zero point one zero molar titrant, the computed concentration is zero point zero nine molar.",
+      "observed_stt": "with 95.4% sensitivity and 22.5 milliliters of 0.10 molar titrant, the computed concentration is 0.09 molar.",
+      "latency_ms": 4926.5,
+      "ttfa_ms": 1003.2,
+      "audio_duration_s": 10.24,
+      "request_id": "2C6uUWKmHmg",
+      "cached": true,
+      "status": "ok"
+    },
+    {
+      "category": "Mathematical expressions",
+      "input_text": "By Newton's second law, F = ma, so 12 Newtons on 3 kilograms gives 4 m/s^2, while Merge Sort runs in O(n log n) time.",
+      "normalized_text": "By Newton's second law, F equals m a, so 12 Newtons on 3 kilograms gives 4 meters per second squared, while Merge Sort runs in O of n log n time.",
+      "expected_spoken": "By Newton's second law, F equals m a, so 12 Newtons on 3 kilograms gives 4 meters per second squared, while Merge Sort runs in O of n log n time.",
+      "observed_stt": "By Newton's second law, f equals ma, so 12 newtons on three kilograms gives four meters per second squared, while Mergsort runs in O of n log n time.",
+      "latency_ms": 24236.2,
+      "ttfa_ms": 1058.6,
+      "audio_duration_s": 11.44,
+      "request_id": "pV_dNrZZrXI",
+      "cached": true,
+      "status": "ok"
+    },
+    {
+      "category": "Abbreviations and acronyms",
+      "input_text": "Monitor pH, CO2, H2O, GDP, and API latency during the Ph.D. viva.",
+      "normalized_text": "Monitor p H, C O 2, H 2 O, G D P, and A P I latency during the Ph.D. viva.",
+      "expected_spoken": "Monitor p H, C O 2, H 2 O, G D P, and A P I latency during the Ph.D. viva.",
+      "observed_stt": "monitor pH CO2, H2O, GDP, and API latency during the PhD Viva.",
+      "latency_ms": 4195.7,
+      "ttfa_ms": 1236.9,
+      "audio_duration_s": 7.68,
+      "request_id": "NigtqcGYaSs",
+      "cached": true,
+      "status": "ok"
+    },
+    {
+      "category": "Long academic sentence",
+      "input_text": "Because the recursive divide step halves an input array of length n at each level of the recursion tree, there are logarithm base two of n levels in total, and merging sorted subarrays at every level requires linear work proportional to n.",
+      "normalized_text": "Because the recursive divide step halves an input array of length n at each level of the recursion tree, there are logarithm base two of n levels in total, and merging sorted subarrays at every level requires linear work proportional to n.",
+      "expected_spoken": "Full coherent reading of the multi-clause algorithmic complexity explanation without truncation or cadence breakdown.",
+      "observed_stt": "Because the recursive divide step has an input array of length n at each level of the recursion tree, there are logarithm-based two of n levels in total, and merging sorted sub-arrays at every level requires linear work proportional to n.",
+      "latency_ms": 8458.5,
+      "ttfa_ms": 2742.5,
+      "audio_duration_s": 14.96,
+      "request_id": "z_uuc6oelxE",
+      "cached": true,
+      "status": "ok"
+    }
+  ],
+  "multi_speaker_check": {
+    "title": "Newton's Second Law: Force, Mass, and Acceleration",
+    "speakers": {
+      "Aarav": {
+        "name": "Owen",
+        "uid": "3ZFJotntJMBwFIHQ"
+      },
+      "Maya": {
+        "name": "Laurel",
+        "uid": "4E45q0XDPBKgotfA"
+      }
+    },
+    "total_duration_s": 53.84,
+    "synthesis_mode": "Gradium Streaming TTS (Multi-speaker sequential assembly with controlled timing & overlap)",
+    "full_duplex_status": {
+      "available": false,
+      "mode": "separate-speaker-fallback",
+      "reason": "Installed Gradium SDK (0.6.5) provides streaming single-voice TTS (speech/tts), ASR (speech/asr), and Speech-to-Speech (speech/s2s), without a native multi-turn Full-Duplex TTS endpoint. Using sequential per-speaker Gradium TTS synthesis with controlled turn timing and overlap."
+    },
+    "turn_count": 6,
+    "overlap_turns": 1
+  }
+}
